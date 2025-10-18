@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from "react";
-import PropTypes from "prop-types";
+// import PropTypes from "prop-types";
 import SearchIcon from "@/assets/icons/table/SearchIcon";
 import FilterIcon from "@/assets/icons/table/FilterIcon";
 import ExportIcon from "@/assets/icons/table/ExportIcon";
@@ -110,23 +110,23 @@ const CouponsTable = ({ data }) => {
   );
 };
 
-// ✅ PropTypes to remove yellow warnings
-CouponsTable.propTypes = {
-  data: PropTypes.arrayOf(
-    PropTypes.shape({
-      name: PropTypes.string,
-      type: PropTypes.string,
-      code: PropTypes.string,
-      uses: PropTypes.number,
-      plan119: PropTypes.number,
-      plan199: PropTypes.number,
-      validFrom: PropTypes.string,
-      validUntil: PropTypes.string,
-      commission: PropTypes.string,
-      status: PropTypes.string,
-    })
-  ),
-};
+// // ✅ PropTypes to remove yellow warnings
+// CouponsTable.propTypes = {
+//   data: PropTypes.arrayOf(
+//     PropTypes.shape({
+//       name: PropTypes.string,
+//       type: PropTypes.string,
+//       code: PropTypes.string,
+//       uses: PropTypes.number,
+//       plan119: PropTypes.number,
+//       plan199: PropTypes.number,
+//       validFrom: PropTypes.string,
+//       validUntil: PropTypes.string,
+//       commission: PropTypes.string,
+//       status: PropTypes.string,
+//     })
+//   ),
+// };
 
 // ✅ Parent container
 const CouponsTableContainer = () => {
